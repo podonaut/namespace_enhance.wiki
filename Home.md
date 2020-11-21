@@ -24,7 +24,7 @@ Go to this directory:
 
 `<your wordpress install>/wp-content/plugins/podlove-publisher/lib/modules`
 
-Download the [release zip](https://github.com/podonaut/namespace_enhance/releases/download/v0.1/namespace_enhance.tar.gz):
+Download the [release zip](https://github.com/podonaut/namespace_enhance/releases/download/v0.1/namespace_enhance.tar.gz) and unpack it in that directory:
 
 `wget https://github.com/podonaut/namespace_enhance/releases/download/v0.1/namespace_enhance.tar.gz`
 
@@ -70,4 +70,6 @@ There is a lot of caching going on in the world of websites. Sometimes if you ar
 ### **DO NOT DO AN AUTOMATIC UPDATE OF THE PODLOVE PLUGIN IF YOU HAVE THIS MODULE INSTALLED**
 
 Again this is a pre-beta hack.  Best case it blows away your copied module and you have to do this all over again. I had a case where the whole podlove plugin erased itself.  I had to add it again and then this hack, but it is all working again.
+
+### IF ANYTHING GOES WRONG, JUST DELETE THE `namespace_enhance` DIRECTORY FROM THE MODULES.
 
