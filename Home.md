@@ -26,7 +26,7 @@ Go to this directory:
 
 Download the release zip:
 
-`wget https://github.com/podonaut/namespace_enhance/releases/download/v0.1/namespace_enhance.tar.gz`
+`wget [https://github.com/podonaut/namespace_enhance/releases/download/v0.1/namespace_enhance.tar.gz](https://github.com/podonaut/namespace_enhance/releases/download/v0.1/namespace_enhance.tar.gz)`
 
 `tar -zxvf namespace_enhance.tar.gz`
 
