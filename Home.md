@@ -1,6 +1,6 @@
 ## WARNING THIS IS WEBSITE HACKING, DON'T PROCEED IF YOU DON'T KNOW HOW TO LINUX ON A SERVER (IT'S UNIX SYSTEM, I KNOW THIS!)
 
-This is a module for the podlove plugin used on wordpress.  podlove allows it functionality to be enhanced by a directory to a subfolder written in php.
+This is a module for the [podlove](https://wordpress.org/plugins/podlove-podcasting-plugin-for-wordpress/) plugin used on wordpress.  podlove allows it functionality to be enhanced by a directory to a subfolder written in php.
 
 To add this module it expected that the user is comfortable with adding directories and files to a subdirectory of your wordpress install.  
 
