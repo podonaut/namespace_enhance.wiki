@@ -64,7 +64,7 @@ And this is what your RSS feed should look like:
 
 ![](https://github.com/podonaut/namespace_enhance/blob/main/images/ns04.png)
 
-REMEMBER:
+**REMEMBER**:
 There is a lot of caching going on in the world of websites. Sometimes if you are refreshing a lot, you may not see an updated RSS feed as your wordpress might be caching, podlove might be caching and if you use cloudflare it might also have a cached version. Give it 10 minutes and try again, or maybe another browser.
 
 ### **DO NOT DO AN AUTOMATIC UPDATE OF THE PODLOVE PLUGIN IF YOU HAVE THIS MODULE INSTALLED**
