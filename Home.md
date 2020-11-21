@@ -23,17 +23,17 @@ in the directory you should find a new directory namespace_enhance.
 
 Going back to the admin section of your wordpress site. Click on the the modules submenu for podlove in the left hand side bar of the admin menu.
 
-![Menu](images/ns00.png)
+![Menu](https://github.com/podonaut/namespace_enhance/blob/main/images/ns00.png)
 
 The modules page will look now have an extra option
 
-![](images/ns01.png)
+![](https://github.com/podonaut/namespace_enhance/blob/main/images/ns01.png)
 
 Click the radio button on the left and at the bottom of the page there is a big save button, click SAVE
 
 Now the same module will have more options, and look like this:
 
-![](images/ns02.png)
+![](https://github.com/podonaut/namespace_enhance/blob/main/images/ns02.png)
 
 **Locked **just enables or disables the podcast:locked tag
 
